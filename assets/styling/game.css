@@ -1,0 +1,35 @@
+#board {
+  margin-top: 50px;
+}
+#backboard {
+  stroke: cadetblue;
+  stroke-width: "0.5%";
+  fill: #606060;
+}
+
+.game input {
+  font-size: 30px;
+}
+.no_display {
+  display: none;
+}
+
+.p30v, .m330v {
+  stroke: red;
+}
+.p90v, .m270v {
+  stroke: white;
+}
+.p150v, .m210v {
+  stroke: red;
+}
+.p210v, .m210v {
+  stroke: dodgerblue;
+}
+.p270v, m90v {
+  stroke: red;
+}
+.p330v, .m30v {
+  stroke: dodgerblue;
+}
+

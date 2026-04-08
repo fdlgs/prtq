@@ -1,0 +1,35 @@
+.cellbase {
+    stroke-width: 200;
+    stroke:#5c5c5c; 
+    fill: #505050;
+}
+
+.black_cellbase {
+    stroke-width: 800;
+    stroke:black; 
+    fill: #303030;
+}
+
+.blue_cellbase {
+    stroke-width: 800;
+    stroke: dodgerblue; 
+    fill: #6691bd;
+}
+
+.red_cellbase {
+    stroke-width: 800;
+    stroke:red; 
+    fill: #c27171
+}
+
+.white_cellbase {
+    stroke-width: 800;
+    stroke:white; 
+    fill: #d0d0d0;
+}
+
+.yellow_cellbase {
+    stroke-width: 800;
+    stroke:yellow; 
+    fill: #d1d187;
+}
