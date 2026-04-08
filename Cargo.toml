@@ -2,11 +2,11 @@
 name = "prtq"
 version = "0.1.0"
 description = "prtq scene composer"
-authors = ["fdlgs <fdesloges@hotmail.com>"]
+authors = ["François Desloges <fdesloges@hotmail.com>"]
 edition = "2024"
 license = "GPL-3.0-only"
 repository = "https://github.com/fdlgs/prtq"
-readme = "REAMDE.dm"
+readme = "README.md"
 
 
 
