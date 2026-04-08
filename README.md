@@ -6,7 +6,7 @@ prtq scene composer
 
 ## Installation
 
-There's been issues with the toolchain to build `prtq` as of early April 2026: the most version of everything (`rustc 1.94.1` and `dioxus 0.7.5`) doesn't allow to build it properly.
+There's been issues with the toolchain to build `prtq` as of early April 2026: the most recent versions of everything (`rustc 1.94.1` and `dioxus 0.7.5`) don't allow to build it properly.
 
 A working combination of toolchain is already setup in this repository:
 
@@ -22,7 +22,7 @@ For it to work, you need this toolchain to be installed :
     
  - the `wasm32-unknown-unknown`  target for toolchain `1.93.1`
     ```
-    > rustup  target add wasm32-unknown-unknown --toolchain 1.93.1
+    > rustup target add wasm32-unknown-unknown --toolchain 1.93.1
     ```
  - the `dioxus-cli`  (providing the `dx` command) version `0.7.3`
     ```
