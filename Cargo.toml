@@ -15,14 +15,14 @@ readme = "REAMDE.dm"
 [dependencies]
 const_format = "0.2.35"
 derive_more = { version = "2.1.1", features = ["not", "from", "index", "display"] }
-dioxus = { version = "0.7.5", features = ["router", "fullstack", "logger"] }
+dioxus = { version = "=0.7.3", features = ["router", "fullstack", "logger"] }
 
 gloo-timers = { version = "0.4.0", features = ["futures"] }
 strum = "0.28.0"
 strum_macros = "0.28.0"
 #wasm-bindgen = { version = "0.2.114", optional = true }
 #wasm-timer = "0.2.5"
-#web-sys = { version = "0.3.91", features = [
+#web-sys = { version = "0.391", features = [
 #    "SvgAnimationElement",
 #], optional=true}
 
